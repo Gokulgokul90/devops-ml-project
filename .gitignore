@@ -1,0 +1,6 @@
+venv/
+*.pkl
+*.json
+nohup.out
+__pycache__/
+
